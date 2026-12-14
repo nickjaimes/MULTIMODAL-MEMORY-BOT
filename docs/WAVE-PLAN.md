@@ -34,3 +34,32 @@ The practical edition of the memory idea, inspired by M3-Agent
   will say so in plain words.
 
 *Plan written Dec 15, 2026. Status remains: foundation — not yet built.*
+
+## True results — December 15, 2026
+
+Built and run locally on December 15, 2026, on the same shared
+engine as its pair M3-AGENT, with its own branding and sample life.
+Full record: `docs/DEMO-RESULTS.md`.
+
+- **Episode diary:** `episodes.jsonl`, 16 original fictional
+  episodes of a family home (2026-09-06 to 2026-11-22), each with
+  date, people, place and text note; 4 carry an image caption and 2
+  an audio transcript, both stored text descriptions. Plain lines,
+  readable and editable by hand, owned by the user.
+- **Recall:** TF-IDF word matching over the stored episodes (Wave 1
+  RAG-ANYTHING pattern, our own code), answers quoted word for word
+  with episode id + date citations. Person and date-range filters,
+  a timeline listing, and an `add` command that appends to the plain
+  file are included.
+- **Evidence run:** `python3 run_demo.py --write` — **10/10 checks
+  passed**: 9 recall questions with expected top citation and
+  expected words (including one answerable only from an
+  image-caption field, one only from an audio-transcript field, and
+  one not-in-memory question answered honestly), plus 1
+  add-then-recall persistence check on a temporary copy.
+- **Status now:** Demonstration — small scale, exactly as far as
+  that run proves.
+- **Honest ceilings, unchanged:** small, scripted demonstration —
+  not a continuously perceiving agent. Recall is retrieval over
+  stored notes, not machine learning; captions and transcripts are
+  stored text, and no vision or speech model runs in this edition.
